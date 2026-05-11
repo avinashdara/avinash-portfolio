@@ -284,13 +284,13 @@ export default function Portfolio() {
             <a href="https://www.linkedin.com/in/avinashdara" target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
               <LinkedinIcon /> LinkedIn
             </a>
-            <a href="mailto:avinashdara91@gmail.com" className={styles.contactLink}>
+            <a href="mailto:avinash.warrior@gmail.com" className={styles.contactLink}>
               <Mail size={18} /> Email
             </a>
             <a href="/Resume_Avinash_Dara_2026.pdf" target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
               <Download size={18} /> Resume
             </a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
+            <a href="https://github.com/avinashdara" target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
               <GithubIcon /> GitHub
             </a>
           </motion.div>
