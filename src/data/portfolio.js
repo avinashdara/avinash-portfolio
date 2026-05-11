@@ -6,8 +6,8 @@ export const stats = [
 ];
 
 export const career = [
-  { year: "Oct 2025 – now", company: "Enterprise SaaS", role: "Product Lead – AI · L&D Agent, JIT Microlearning, Agentic Authoring" },
-  { year: "2022 – Sep 2025", company: "EdTech", role: "Head of Product – AI & Platform · Grew paid subs 800 → 30,000" },
+  { year: "Oct 2025 – now", company: "Highspot", role: "Product Lead – AI · L&D Agent, JIT Microlearning, Agentic Authoring" },
+  { year: "2022 – Sep 2025", company: "NxtWave", role: "Head of Product – AI & Platform · Grew paid subs 800 → 30,000" },
   { year: "2018 – 2022", company: "CyberEye", role: "Senior PM – Enterprise IoT & SaaS · Delivered large-scale public utility deployments" },
   { year: "2014 – 2017", company: "iBuild", role: "Founding Product Manager" },
   { year: "2012 – 2014", company: "NVIDIA", role: "ASIC Design Engineer" }
